@@ -6,7 +6,7 @@ require (
 	github.com/jamespfennell/xz v0.1.2
 	github.com/klauspost/compress v1.20.5
 	github.com/ulikunitz/xz v0.5.18
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	gotest.tools/v3 v3.5.2
 )
 
